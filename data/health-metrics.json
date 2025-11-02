@@ -1,45 +1,20 @@
-{
-  "user": "Alex",
-  "metrics": [
-    {
-      "date": "2024-01-01",
-      "type": "sleep",
-      "duration": "7.5"
-    },
-    {
-      "date": "2024-01-01",
-      "type": "nutrition",
-      "calories": "2100"
-    },
-    {
-      "date": "2024-01-02",
-      "type": "sleep",
-      "duration": "8.0"
-    },
-    {
-      "date": "2024-01-02",
-      "type": "nutrition",
-      "calories": "2250"
-    },
-    {
-      "date": "2024-01-03",
-      "type": "sleep",
-      "duration": "6.5"
-    },
-    {
-      "date": "2024-01-03",
-      "type": "nutrition",
-      "calories": "2000"
-    },
-    {
-      "date": "2024-01-04",
-      "type": "sleep",
-      "duration": "7.8"
-    },
-    {
-      "date": "2024-01-04",
-      "type": "nutrition",
-      "calories": "2300"
-    }
-  ]
-}
+[
+  {
+    "date": "2025-11-01",
+    "steps": 8500,
+    "heartRate": 72,
+    "sleepHours": 7
+  },
+  {
+    "date": "2025-11-02",
+    "steps": 9100,
+    "heartRate": 70,
+    "sleepHours": 6.5
+  },
+  {
+    "date": "2025-11-03",
+    "steps": 10200,
+    "heartRate": 68,
+    "sleepHours": 8
+  }
+]
